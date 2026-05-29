@@ -1,0 +1,24 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug NestJS Backend",
+      "type": "node",
+      "request": "launch",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "--require",
+        "ts-node/register",
+        "--require",
+        "tsconfig-paths/register"
+      ],
+      "args": ["${workspaceFolder}/apps/backend/src/main.ts"],
+      "env": {
+        "TS_NODE_PROJECT": "${workspaceFolder}/apps/backend/tsconfig.json"
+      },
+      "cwd": "${workspaceFolder}/apps/backend",
+      "sourceMaps": true,
+      "outFiles": ["${workspaceFolder}/apps/backend/dist/**/*.js"]
+    }
+  ]
+}
